@@ -1,14 +1,14 @@
 asgiref==3.13.0
     # via django
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-coverage==7.17.3
+coverage==7.18.0
     # via pytest-cov
 dj-database-url==3.1.2
     # via pipetrace (pyproject.toml)
-django==5.2.19
+django==5.2.20
     # via
     #   pipetrace (pyproject.toml)
     #   dj-database-url
@@ -18,17 +18,17 @@ greenlet==3.5.6
     # via playwright
 gunicorn==27.0.1
     # via pipetrace (pyproject.toml)
-idna==3.20
+idna==3.21
     # via requests
 iniconfig==2.3.1
     # via pytest
 openpyxl==3.1.5
     # via pipetrace (pyproject.toml)
-packaging==26.3
+packaging==26.4
     # via pytest
 pillow==13.0.0
     # via pipetrace (pyproject.toml)
-playwright==1.65.2
+playwright==1.65.3
     # via pipetrace (pyproject.toml)
 pluggy==1.7.0
     # via
@@ -51,7 +51,7 @@ pytest-django==4.14.0
     # via pipetrace (pyproject.toml)
 requests==2.34.2
     # via pipetrace (pyproject.toml)
-ruff==0.17.5
+ruff==0.17.6
     # via pipetrace (pyproject.toml)
 sqlparse==0.6.1
     # via django
